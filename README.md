@@ -18,3 +18,20 @@ A Python-to-Power BI workflow demonstrating insights and data-driven suggestions
 
 
 # Findings and Workshop Recommendations
+In this sample, the most common AI use cases for professionals are coding, customer support, and writing. For students, the most common AI use cases are studying and writing. 
+Students are reported to use AI slightly more on a daily basis, with the their average daily AI hours equaling 3.05 hours. Professionals, on the other hand, report using AI an average of 2.83 daily hours. It is important to note, however, that the median AI daily hours for both groups are 2 hours. Furthermore, the scatterplot demonstrates an extreme value of 23 daily AI hours for a professional individual. This is worth exploring with stakeholders and other collaborators as this value appears unlikely in a realistic scenario.
+ChatGPT is reported as the most common AI tool used, followed by Google Gemini.
+Individuals using AI 3 or more hours on a daily basis had higher median productivity scores. Professional individuals reported saving a median of 4.90 weekly hours, while students reported saving a median of 5.05 weekly hours.
+
+Based on these findings, it is evident that AI can help increase productivity and save time in this sample of students and professionals. Hence, developing workshops to aid students and professionals in utilizing AI strategically can be beneficial for their development. Moreover, developing a shared workshop session that includes writing and coding topics, as these topics were the two most common use cases for both groups, can be helpful. For students, AI workshops can center around studying strategies and exercises, while for professionals these sessions can focus on customer-support techniques.
+
+# Reproducing the Report
+Download the source CSV file from Kaggle and place it in a filepath that can be read by the Jupyter notebook. Run the notebook in JupyterLab. The preprocessed file to be exported should contain 236 records. To refresh the Power BI report with the exported CSV file, click Transform data, and update the file path in the AI Usage Dashboard's query source step. Select Close & Apply.
+
+The Power BI report is also available in this repository to download. The report starts with a User Guide on how to utilize the dashboard platform. Click on AI Usage Dashboard on the side bar of the user guide to view the dashboard.
+
+# Data Source
+Title: AI Usage and Impact on Students & Professionals
+Published by: Eisha Tuz Zuhra
+Source Website: Kaggle
+License: CC0: Public Domain
